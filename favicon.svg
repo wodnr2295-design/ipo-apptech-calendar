@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="오늘의 줍줍 캘린더">
+  <rect width="64" height="64" rx="14" fill="#14452f"/>
+  <rect x="12" y="17" width="40" height="34" rx="6" fill="#f6f3ec"/>
+  <rect x="12" y="17" width="40" height="9" rx="4" fill="#b8402a"/>
+  <rect x="20" y="11" width="4" height="10" rx="2" fill="#f6f3ec"/>
+  <rect x="40" y="11" width="4" height="10" rx="2" fill="#f6f3ec"/>
+  <path d="M22 40.5l6.5 6L43 33" fill="none" stroke="#14452f" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

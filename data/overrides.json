@@ -1,0 +1,20 @@
+{
+  "_note": "38커뮤니케이션 상세 페이지에 아직 비어 있는 값을, 다른 공식 출처에서 확인한 값으로만 채웁니다. 추정값은 넣지 않습니다. key는 종목명이며, update_data.py가 이름이 일치할 때만 덮어씁니다.",
+  "ipos": {
+    "우리투자스팩1호": {
+      "listingDate": "2026-12-14",
+      "listingSourceName": "KRX KIND 공모기업현황",
+      "listingSourceUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+    },
+    "이노보테라퓨틱스": {
+      "listingDate": "2026-12-16",
+      "listingSourceName": "KRX KIND 공모기업현황",
+      "listingSourceUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+    },
+    "씨아이에스케미칼": {
+      "listingDate": "2026-12-22",
+      "listingSourceName": "KRX KIND 공모기업현황",
+      "listingSourceUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
+    }
+  }
+}
