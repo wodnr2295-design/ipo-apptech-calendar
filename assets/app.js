@@ -290,7 +290,7 @@
   }
 
   /* ------------------------------------------------------------ list view */
-  function ipoCard(x) {
+  function ipoCard(x, mode) {
     var card = el("article", "card");
     card.id = "ipo-" + x.id;
 
@@ -301,7 +301,9 @@
     var badges = el("div", "card-badges");
     if (x.market) badges.appendChild(el("span", "badge badge-market", x.market));
     var st = ipoStatus(x);
-    if (st === "청약중") badges.appendChild(el("span", "badge badge-open", "청약중"));
+    if (mode === "listing") {
+      badges.appendChild(x.listingDate ? ddayBadge(x.listingDate, "상장 ") : el("span", "badge badge-muted", "상장일 미정"));
+    } else if (st === "청약중") badges.appendChild(el("span", "badge badge-open", "청약중"));
     else if (st === "예정") badges.appendChild(ddayBadge(x.applyStart, "청약 "));
     else badges.appendChild(el("span", "badge badge-muted", "청약 마감"));
     head.appendChild(badges);
@@ -476,7 +478,7 @@
       }
       var cell = el("div");
       cell.appendChild(el("div", "hl-kind", r.label));
-      cell.appendChild(r.ipo ? ipoCard(r.ipo) : apptechCard(r.item));
+      cell.appendChild(r.ipo ? ipoCard(r.ipo, state.filter === "listing" ? "listing" : null) : apptechCard(r.item));
       items.appendChild(cell);
     });
 
@@ -642,7 +644,7 @@
         var items = el("div", "day-items");
         list.forEach(function (e) {
           items.appendChild(el("div", "hl-kind", e.label));
-          items.appendChild(e.ipo ? ipoCard(e.ipo) : apptechCard(e.item));
+          items.appendChild(e.ipo ? ipoCard(e.ipo, state.filter === "listing" ? "listing" : null) : apptechCard(e.item));
         });
         detail.appendChild(items);
       }
