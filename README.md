@@ -13,9 +13,36 @@ Settings → Pages → **Deploy from a branch** → 브랜치 `main`, 폴더 `/ 
 
 ## 자동 갱신
 
-`.github/workflows/update-calendar.yml`이 매일 06:10(KST)과 평일 16:10(KST)에
-`update_data.py`를 실행하고 `data/calendar.json`·`sitemap.xml` 변경분을 커밋합니다.
+GitHub 웹에서 **Add file → Create new file** 로 `.github/workflows/update-calendar.yml` 을 만들고
+아래 내용을 붙여 넣으면, 매일 06:10(KST)과 평일 16:10(KST)에 `update_data.py`를 실행해
+`data/calendar.json`·`sitemap.xml` 변경분을 커밋합니다.
 Pages가 `main` 브랜치를 보고 있으므로 커밋 후 자동으로 반영됩니다.
+
+```yaml
+name: 캘린더 데이터 자동 갱신
+on:
+  schedule:
+    - cron: "10 21 * * *"   # 06:10 KST
+    - cron: "10 7 * * 1-5"  # 16:10 KST 평일
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 update_data.py
+      - run: |
+          git config user.name  "jupjup-calendar-bot"
+          git config user.email "dkahdekd@naver.com"
+          git add data/calendar.json sitemap.xml
+          git diff --cached --quiet || git commit -m "chore: 캘린더 자동 갱신 $(TZ=Asia/Seoul date +%Y-%m-%d)"
+          git push
+```
 
 ```bash
 python3 update_data.py --dry-run   # 파일을 쓰지 않고 확인
