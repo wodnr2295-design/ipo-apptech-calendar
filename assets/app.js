@@ -410,10 +410,18 @@
 
     ipos.forEach(function (x) {
       var st = ipoStatus(x);
-      // 청약중인 종목은 오늘 날짜에 놓아야 목록에서 빠지지 않습니다.
-      var d = st === "청약중" ? TODAY : st === "예정" ? x.applyStart : x.listingDate;
+      var d, label;
+      if (filter === "listing") {
+        // 상장일 필터에서는 청약일이 아니라 상장일 기준으로 놓습니다.
+        if (!x.listingDate) return;
+        d = x.listingDate;
+        label = "상장";
+      } else {
+        // 청약중인 종목은 오늘 날짜에 놓아야 목록에서 빠지지 않습니다.
+        d = st === "청약중" ? TODAY : st === "예정" ? x.applyStart : x.listingDate;
+        label = st === "청약중" ? "청약중" : st === "예정" ? "청약 시작" : "상장";
+      }
       if (!d || d < TODAY) return;
-      var label = st === "청약중" ? "청약중" : st === "예정" ? "청약 시작" : "상장";
       rows.push({ date: d, label: label + " · " + (x.market || "코스닥"), ipo: x, order: st === "마감" ? 1 : 0 });
     });
     apps.forEach(function (a) {
