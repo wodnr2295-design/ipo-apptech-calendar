@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://wodnr2295-design.github.io/ipo-apptech-calendar/sitemap.xml
+Sitemap: https://jupjup-calendar.netlify.app/sitemap.xml

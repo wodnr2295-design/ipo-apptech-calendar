@@ -3,7 +3,7 @@
 공모주 청약·환불·상장 일정과 앱테크·정부지원금 신청 마감을 한 화면에 모은 정적 사이트입니다.
 이 저장소의 내용이 그대로 GitHub Pages로 배포됩니다.
 
-- 주소: https://wodnr2295-design.github.io/ipo-apptech-calendar/
+- 주소: https://jupjup-calendar.netlify.app/
 - 문의·제보: dkahdekd@naver.com
 - 공모주 일정 출처: 38커뮤니케이션 공모주 청약일정, 금융감독원 DART, KRX KIND
 
