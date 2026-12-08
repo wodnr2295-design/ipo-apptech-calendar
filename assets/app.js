@@ -2,11 +2,15 @@
    오늘의 줍줍 캘린더 — app.js
    - data/calendar.json 하나만 읽어서 리스트 / 주간 / 월간 세 화면을 그립니다.
    - 날짜 계산은 모두 '한국 시간 기준 날짜 문자열(YYYY-MM-DD)' 비교로 합니다.
+   - 데이터 직독 구조: GitHub Pages의 최신 calendar.json을 먼저 읽고,
+     실패하면 같은 사이트의 ./data/calendar.json(마지막 배포 사본)으로 대체합니다.
    ========================================================================== */
 (function () {
   "use strict";
 
-  var DATA_URL = "data/calendar.json";
+  /* 데이터만 갱신하는 커밋은 Netlify 빌드를 건너뛰므로, 화면은 GitHub Pages 원본을 먼저 봐야 최신입니다. */
+  var DATA_PRIMARY = "https://wodnr2295-design.github.io/ipo-apptech-calendar/data/calendar.json";
+  var DATA_FALLBACK = "data/calendar.json";
   var WEEK = ["일", "월", "화", "수", "목", "금", "토"];
   var state = { filter: "all", view: "list", month: null, selected: null };
   var DATA = null;
@@ -703,15 +707,28 @@
     view.appendChild(el("div", "empty", msg));
   }
 
+  /* 캐시 방지용 query 를 붙여 JSON 을 읽습니다. */
+  function fetchJSON(url) {
+    var bust = url + (url.indexOf("?") < 0 ? "?" : "&") + "v=" + Date.now();
+    return fetch(bust, { cache: "no-store" }).then(function (res) {
+      if (!res.ok) throw new Error("HTTP " + res.status + " — " + url);
+      return res.json();
+    });
+  }
+
+  /* GitHub Pages 우선 → 실패 시 로컬 사본. */
+  function loadData() {
+    return fetchJSON(DATA_PRIMARY).catch(function (err) {
+      console.warn("[줍줍캘린더] GitHub Pages 데이터를 읽지 못해 로컬 사본을 씁니다.", err);
+      return fetchJSON(DATA_FALLBACK);
+    });
+  }
+
   function boot() {
     TODAY = todayKST();
     var view = document.getElementById("view");
     view.innerHTML = '<div class="skeleton"></div><div class="skeleton"></div><div class="skeleton"></div>';
-    fetch(DATA_URL, { cache: "no-store" })
-      .then(function (res) {
-        if (!res.ok) throw new Error("HTTP " + res.status);
-        return res.json();
-      })
+    loadData()
       .then(function (data) {
         DATA = { ipos: data.ipos || [], apptech: data.apptech || [], updatedAt: data.updatedAt, site: data.site || {} };
         // 데이터 기준일이 브라우저 날짜보다 미래면(시계 오차) 데이터 기준일을 따릅니다.
