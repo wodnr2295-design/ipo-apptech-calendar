@@ -9,8 +9,8 @@
     "youtubeLabel": "줍줍연구소",
     "disclaimer": "이 사이트는 공개된 일정을 정리해 보여 주는 정보 페이지입니다. 특정 종목의 매수·매도 권유가 아니며, 공모가·일정은 증권신고서 정정 등으로 바뀔 수 있습니다. 청약 전 주관 증권사 공지와 투자설명서를 확인하세요."
   },
-  "updatedAt": "2026-12-09T07:26:43+09:00",
-  "baseDate": "2026-12-09",
+  "updatedAt": "2026-12-10T17:29:13+09:00",
+  "baseDate": "2026-12-10",
   "ipos": [
     {
       "id": "2329",
@@ -39,7 +39,7 @@
       "totalShares": 5000000,
       "sourceUrl": "http://38.co.kr/html/fund/?o=v&no=2329",
       "sourceName": "38커뮤니케이션 공모주 청약일정",
-      "fetchedAt": "2026-12-09T07:26:43+09:00"
+      "fetchedAt": "2026-12-10T17:29:13+09:00"
     },
     {
       "id": "2339",
@@ -68,7 +68,7 @@
       "totalShares": 2030000,
       "sourceUrl": "http://38.co.kr/html/fund/?o=v&no=2339",
       "sourceName": "38커뮤니케이션 공모주 청약일정",
-      "fetchedAt": "2026-12-09T07:26:41+09:00"
+      "fetchedAt": "2026-12-10T17:29:12+09:00"
     },
     {
       "id": "2325",
@@ -97,7 +97,7 @@
       "totalShares": 1780000,
       "sourceUrl": "http://38.co.kr/html/fund/?o=v&no=2325",
       "sourceName": "38커뮤니케이션 공모주 청약일정",
-      "fetchedAt": "2026-12-09T07:26:40+09:00"
+      "fetchedAt": "2026-12-10T17:29:11+09:00"
     },
     {
       "id": "2336",
@@ -126,7 +126,7 @@
       "totalShares": 5000000,
       "sourceUrl": "http://38.co.kr/html/fund/?o=v&no=2336",
       "sourceName": "38커뮤니케이션 공모주 청약일정",
-      "fetchedAt": "2026-12-09T07:26:39+09:00"
+      "fetchedAt": "2026-12-10T17:29:10+09:00"
     },
     {
       "id": "2342",
@@ -155,7 +155,7 @@
       "totalShares": 2300000,
       "sourceUrl": "http://38.co.kr/html/fund/?o=v&no=2342",
       "sourceName": "38커뮤니케이션 공모주 청약일정",
-      "fetchedAt": "2026-12-09T07:26:38+09:00"
+      "fetchedAt": "2026-12-10T17:29:09+09:00"
     },
     {
       "id": "2338",
@@ -184,7 +184,7 @@
       "totalShares": 2200000,
       "sourceUrl": "http://38.co.kr/html/fund/?o=v&no=2338",
       "sourceName": "38커뮤니케이션 공모주 청약일정",
-      "fetchedAt": "2026-12-09T07:26:37+09:00"
+      "fetchedAt": "2026-12-10T17:29:08+09:00"
     },
     {
       "id": "2331",
@@ -213,7 +213,7 @@
       "totalShares": 2400000,
       "sourceUrl": "http://38.co.kr/html/fund/?o=v&no=2331",
       "sourceName": "38커뮤니케이션 공모주 청약일정",
-      "fetchedAt": "2026-12-09T07:26:36+09:00"
+      "fetchedAt": "2026-12-10T17:29:07+09:00"
     },
     {
       "id": "2334",
@@ -242,7 +242,7 @@
       "totalShares": 4400000,
       "sourceUrl": "http://38.co.kr/html/fund/?o=v&no=2334",
       "sourceName": "38커뮤니케이션 공모주 청약일정",
-      "fetchedAt": "2026-12-09T07:26:35+09:00"
+      "fetchedAt": "2026-12-10T17:29:06+09:00"
     },
     {
       "id": "2321",
@@ -271,7 +271,7 @@
       "totalShares": 2000000,
       "sourceUrl": "http://38.co.kr/html/fund/?o=v&no=2321",
       "sourceName": "38커뮤니케이션 공모주 청약일정",
-      "fetchedAt": "2026-12-09T07:26:34+09:00"
+      "fetchedAt": "2026-12-10T17:29:05+09:00"
     },
     {
       "id": "2352",
@@ -301,7 +301,7 @@
       "totalShares": 800000,
       "sourceUrl": "http://38.co.kr/html/fund/?o=v&no=2352",
       "sourceName": "38커뮤니케이션 공모주 청약일정",
-      "fetchedAt": "2026-12-09T07:26:32+09:00"
+      "fetchedAt": "2026-12-10T17:29:03+09:00"
     },
     {
       "id": "2357",
@@ -330,7 +330,7 @@
       "totalShares": 6250000,
       "sourceUrl": "http://38.co.kr/html/fund/?o=v&no=2357",
       "sourceName": "38커뮤니케이션 공모주 청약일정",
-      "fetchedAt": "2026-12-09T07:26:31+09:00"
+      "fetchedAt": "2026-12-10T17:29:02+09:00"
     },
     {
       "id": "2343",
@@ -359,7 +359,7 @@
       "totalShares": 1700000,
       "sourceUrl": "http://38.co.kr/html/fund/?o=v&no=2343",
       "sourceName": "38커뮤니케이션 공모주 청약일정",
-      "fetchedAt": "2026-12-09T07:26:30+09:00"
+      "fetchedAt": "2026-12-10T17:29:02+09:00"
     },
     {
       "id": "2354",
@@ -388,7 +388,7 @@
       "totalShares": 6500000,
       "sourceUrl": "http://38.co.kr/html/fund/?o=v&no=2354",
       "sourceName": "38커뮤니케이션 공모주 청약일정",
-      "fetchedAt": "2026-12-09T07:26:29+09:00",
+      "fetchedAt": "2026-12-10T17:29:01+09:00",
       "listingSourceName": "KRX KIND 공모기업현황",
       "listingSourceUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcom.do?method=searchPubofrProgComMain"
     },
@@ -415,11 +415,11 @@
         "low": 10000,
         "high": 10000
       },
-      "competition": null,
+      "competition": 5.22,
       "totalShares": 850000,
       "sourceUrl": "http://38.co.kr/html/fund/?o=v&no=2358",
       "sourceName": "38커뮤니케이션 공모주 청약일정",
-      "fetchedAt": "2026-12-09T07:26:29+09:00"
+      "fetchedAt": "2026-12-10T17:29:00+09:00"
     },
     {
       "id": "2353",
@@ -449,7 +449,7 @@
       "totalShares": 2400000,
       "sourceUrl": "http://38.co.kr/html/fund/?o=v&no=2353",
       "sourceName": "38커뮤니케이션 공모주 청약일정",
-      "fetchedAt": "2026-12-09T07:26:27+09:00"
+      "fetchedAt": "2026-12-10T17:28:59+09:00"
     },
     {
       "id": "2356",
@@ -466,19 +466,19 @@
       "refundDate": "2026-12-16",
       "allocationNotice": "2026-12-16",
       "paidInDate": "2026-12-16",
-      "listingDate": null,
-      "priceFixed": null,
+      "listingDate": "2026-12-22",
+      "priceFixed": 6000,
       "bandLow": 8000,
       "bandHigh": 11000,
       "priceForCard": {
-        "low": 8000,
-        "high": 11000
+        "low": 6000,
+        "high": 6000
       },
       "competition": null,
-      "totalShares": 2200000,
+      "totalShares": 2000000,
       "sourceUrl": "http://38.co.kr/html/fund/?o=v&no=2356",
       "sourceName": "38커뮤니케이션 공모주 청약일정",
-      "fetchedAt": "2026-12-09T07:26:26+09:00"
+      "fetchedAt": "2026-12-10T17:28:58+09:00"
     },
     {
       "id": "2355",
@@ -507,7 +507,7 @@
       "totalShares": 2816000,
       "sourceUrl": "http://38.co.kr/html/fund/?o=v&no=2355",
       "sourceName": "38커뮤니케이션 공모주 청약일정",
-      "fetchedAt": "2026-12-09T07:26:25+09:00"
+      "fetchedAt": "2026-12-10T17:28:57+09:00"
     },
     {
       "id": "2362",
@@ -536,7 +536,7 @@
       "totalShares": 2250000,
       "sourceUrl": "http://38.co.kr/html/fund/?o=v&no=2362",
       "sourceName": "38커뮤니케이션 공모주 청약일정",
-      "fetchedAt": "2026-12-09T07:26:24+09:00"
+      "fetchedAt": "2026-12-10T17:28:56+09:00"
     },
     {
       "id": "2341",
@@ -565,7 +565,7 @@
       "totalShares": 2200000,
       "sourceUrl": "http://38.co.kr/html/fund/?o=v&no=2341",
       "sourceName": "38커뮤니케이션 공모주 청약일정",
-      "fetchedAt": "2026-12-09T07:26:23+09:00"
+      "fetchedAt": "2026-12-10T17:28:55+09:00"
     },
     {
       "id": "2363",
@@ -595,7 +595,7 @@
       "totalShares": 1400000,
       "sourceUrl": "http://38.co.kr/html/fund/?o=v&no=2363",
       "sourceName": "38커뮤니케이션 공모주 청약일정",
-      "fetchedAt": "2026-12-09T07:26:22+09:00"
+      "fetchedAt": "2026-12-10T17:28:54+09:00"
     },
     {
       "id": "2365",
@@ -624,7 +624,7 @@
       "totalShares": 7500000,
       "sourceUrl": "http://38.co.kr/html/fund/?o=v&no=2365",
       "sourceName": "38커뮤니케이션 공모주 청약일정",
-      "fetchedAt": "2026-12-09T07:26:21+09:00"
+      "fetchedAt": "2026-12-10T17:28:53+09:00"
     },
     {
       "id": "2360",
@@ -654,7 +654,7 @@
       "totalShares": 2478000,
       "sourceUrl": "http://38.co.kr/html/fund/?o=v&no=2360",
       "sourceName": "38커뮤니케이션 공모주 청약일정",
-      "fetchedAt": "2026-12-09T07:26:21+09:00"
+      "fetchedAt": "2026-12-10T17:28:52+09:00"
     },
     {
       "id": "2361",
@@ -683,7 +683,7 @@
       "totalShares": 6400000,
       "sourceUrl": "http://38.co.kr/html/fund/?o=v&no=2361",
       "sourceName": "38커뮤니케이션 공모주 청약일정",
-      "fetchedAt": "2026-12-09T07:26:20+09:00"
+      "fetchedAt": "2026-12-10T17:28:51+09:00"
     },
     {
       "id": "2348",
@@ -712,7 +712,7 @@
       "totalShares": 4000000,
       "sourceUrl": "http://38.co.kr/html/fund/?o=v&no=2348",
       "sourceName": "38커뮤니케이션 공모주 청약일정",
-      "fetchedAt": "2026-12-09T07:26:19+09:00",
+      "fetchedAt": "2026-12-10T17:28:51+09:00",
       "listingSourceName": "KRX KIND 공모기업현황",
       "listingSourceUrl": "https://kind.krx.co.kr/listinvstg/pubofrprogcomdetail.do?bzProcsNo=20260123000196&method=searchProgComDetailMain"
     },
@@ -745,7 +745,7 @@
       "totalShares": 8700000,
       "sourceUrl": "http://38.co.kr/html/fund/?o=v&no=2364",
       "sourceName": "38커뮤니케이션 공모주 청약일정",
-      "fetchedAt": "2026-12-09T07:26:18+09:00"
+      "fetchedAt": "2026-12-10T17:28:49+09:00"
     }
   ],
   "apptech": [
